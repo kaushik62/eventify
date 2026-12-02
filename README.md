@@ -331,7 +331,7 @@ npm run dev                 # http://localhost:3000
 ```
 
 A seed admin account is created by `schema.sql`:
-`admin@eventify.com` / `Admin@123` (change this in any real deployment).
+`admin@eventify.com` / `admin123` (change this in any real deployment).
 
 ---
 
